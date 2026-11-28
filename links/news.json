@@ -1,8 +1,58 @@
 {
- "updated": "2026-11-27T22:27+00:00",
- "edition": "2026-11-27",
+ "updated": "2026-11-28T21:29+00:00",
+ "edition": "2026-11-28",
  "errors": [],
  "news": [
+  {
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "source": "BleepingComputer",
+   "published": "2026-11-28T17:45+00:00",
+   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+   "categories": [
+    "Threat Intel & Actors",
+    "Data Breach",
+    "Identity & Access"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-11-28",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "source": "BleepingComputer",
+   "published": "2026-11-28T15:32+00:00",
+   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+   "categories": [
+    "Ransomware & Malware"
+   ],
+   "cves": [],
+   "vendors": [
+    "Python",
+    "Windows"
+   ],
+   "edition": "2026-11-28",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "source": "The Hacker News",
+   "published": "2026-11-28T08:08+00:00",
+   "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss…",
+   "categories": [
+    "Identity & Access"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-11-28",
+   "advisories": [],
+   "kev": {}
+  },
   {
    "title": "pCloud confirms password manager hack after suspicious login alerts",
    "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
@@ -8070,61 +8120,6 @@
    "edition": "2026-11-15",
    "advisories": [],
    "kev": {}
-  },
-  {
-   "title": "Cursor confirms security breach led to malicious Claude Code extension",
-   "link": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
-   "source": "BleepingComputer",
-   "published": "2026-11-14T17:27+00:00",
-   "summary": "Cursor confirmed it suffered a security breach that let hackers distribute a malicious Claude Code extension through its marketplace after stealing credentials from AI infrastructure provider Fireworks AI. [...]",
-   "categories": [
-    "Data Breach",
-    "Identity & Access",
-    "AI Security"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-11-14",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "US disrupts North Korean campaign behind $400 million crypto theft",
-   "link": "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
-   "source": "BleepingComputer",
-   "published": "2026-11-14T15:15+00:00",
-   "summary": "The U.S. government has disrupted a North Korean social engineering campaign called 'FaceStealer', responsible for stealing more than $400 million in cryptocurrency. [...]",
-   "categories": [
-    "Threat Intel & Actors"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-11-14",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Attackers Exploit UnrealIRCd Flaw That Enables Server-Level Command Injection",
-   "link": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
-   "source": "The Hacker News",
-   "published": "2026-11-14T12:38+00:00",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added a high-severity security flaw impacting UnrealIRCd, an open-source Internet Relay Chat (IRC) server, to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation…",
-   "categories": [
-    "Vulnerability Management"
-   ],
-   "cves": [
-    "CVE-2026-114713"
-   ],
-   "vendors": [],
-   "edition": "2026-11-14",
-   "advisories": [],
-   "kev": {
-    "CVE-2026-114713": {
-     "added": "2026-11-13",
-     "due": "2026-11-16",
-     "ransomware": false
-    }
-   }
   }
  ],
  "advisories": [
