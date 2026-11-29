@@ -1,8 +1,59 @@
 {
- "updated": "2026-11-28T21:29+00:00",
- "edition": "2026-11-28",
+ "updated": "2026-11-29T21:32+00:00",
+ "edition": "2026-11-29",
  "errors": [],
  "news": [
+  {
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "source": "BleepingComputer",
+   "published": "2026-11-29T15:16+00:00",
+   "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+   "categories": [
+    "Data Breach"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-11-29",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "source": "BleepingComputer",
+   "published": "2026-11-29T14:20+00:00",
+   "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+   "categories": [
+    "Data Breach"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-11-29",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
+   "link": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
+   "source": "Help Net Security",
+   "published": "2026-11-29T09:00+00:00",
+   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug…",
+   "categories": [
+    "Vulnerability Management",
+    "Cloud & Container",
+    "Identity & Access",
+    "AI Security"
+   ],
+   "cves": [],
+   "vendors": [
+    "Entra",
+    "Microsoft"
+   ],
+   "edition": "2026-11-29",
+   "advisories": [],
+   "kev": {}
+  },
   {
    "title": "College Board confirms data breach after unauthorized password changes",
    "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -8029,95 +8080,6 @@
    "cves": [],
    "vendors": [],
    "edition": "2026-11-16",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
-   "source": "BleepingComputer",
-   "published": "2026-11-15T18:29+00:00",
-   "summary": "The FBI is warning that hackers are using an AI-powered penetration testing framework called ARTEX to automate cyberattacks against organizations worldwide, including a recent ConnectWise supply-chain breach that compromised Microsoft 365 customer environments. [...]",
-   "categories": [
-    "Data Breach",
-    "AI Security",
-    "Supply Chain"
-   ],
-   "cves": [],
-   "vendors": [
-    "ConnectWise",
-    "Microsoft"
-   ],
-   "edition": "2026-11-15",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "TSMC employee data breach linked to cloud provider",
-   "link": "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/",
-   "source": "BleepingComputer",
-   "published": "2026-11-15T15:23+00:00",
-   "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) confirmed that personal employee data has been leaked online after a threat actor put 6.9GB of information allegedly stolen from the company up for auction. [...]",
-   "categories": [
-    "Threat Intel & Actors",
-    "Data Breach",
-    "Cloud & Container"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-11-15",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Italy Fines Meta €805 Million Over Facebook's Android Gallery Access Without Explicit Consent",
-   "link": "https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html",
-   "source": "The Hacker News",
-   "published": "2026-11-15T11:27+00:00",
-   "summary": "Meta was fined €805 million in Italy yesterday over a Facebook for Android feature that suggests photos and videos from users' phone galleries for them to post. The Garante, Italy's data protection authority, found that the feature was enabled by default and that the app…",
-   "categories": [
-    "Compliance & Policy"
-   ],
-   "cves": [],
-   "vendors": [
-    "Android"
-   ],
-   "edition": "2026-11-15",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Week in review: Secret stealer hits GitHub repos, Claude Code turned into remote-controlled implant",
-   "link": "https://www.helpnetsecurity.com/2026/11/15/week-in-review-secret-stealer-hits-github-repos-claude-code-turned-into-remote-controlled-implant/",
-   "source": "Help Net Security",
-   "published": "2026-11-15T09:00+00:00",
-   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: What a security leader should tell the CEO about leaked credentials In this Help Net Security interview, Eric Fourrier, CEO of GitGuardian, talks about leaked credentials and…",
-   "categories": [
-    "Ransomware & Malware",
-    "Data Breach",
-    "Identity & Access"
-   ],
-   "cves": [],
-   "vendors": [
-    "GitHub"
-   ],
-   "edition": "2026-11-15",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident",
-   "link": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
-   "source": "The Hacker News",
-   "published": "2026-11-15T08:22+00:00",
-   "summary": "The compromise of Anthropic's official Claude Code extension on Cursor's extension marketplace was the result of the theft of an access key that was exposed in the wake of a breach targeting Fireworks AI. \"An attacker obtained an access key we had issued to Fireworks,\" Cursor…",
-   "categories": [
-    "Data Breach",
-    "AI Security"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-11-15",
    "advisories": [],
    "kev": {}
   }
