@@ -612,9 +612,32 @@ async function renderWhatsNewBanner() {
         </a>`;
 }
 
+// The <head> of each page applies the saved theme before paint; this adds the switch to the top bar.
+function renderThemeToggle() {
+    const nav = document.querySelector('body > nav');
+    if (!nav) return;
+    const root = document.documentElement;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'theme-toggle h-10 w-10 rounded-full border border-slate-300 text-slate-600 hover:text-red-600 hover:border-red-300 transition-all';
+    const sync = () => {
+        const dark = root.classList.contains('dark');
+        btn.innerHTML = `<i class="fa-solid ${dark ? 'fa-sun' : 'fa-moon'}"></i>`;
+        btn.title = btn.ariaLabel = dark ? 'Switch to light theme' : 'Switch to dark theme';
+    };
+    btn.onclick = () => {
+        const dark = root.classList.toggle('dark');
+        try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch {}
+        sync();
+    };
+    sync();
+    nav.append(btn);
+}
+
 // ---------- boot ----------
 
 (async function boot() {
+    renderThemeToggle();
     document.getElementById('nav-toggle')?.addEventListener('click', () => document.body.classList.toggle('nav-open'));
     const current = document.body.dataset.module || 'index';
     let modules = [];
