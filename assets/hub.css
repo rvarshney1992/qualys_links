@@ -70,6 +70,9 @@ html.dark { color-scheme: dark; --surface: #111a2e; --surface-2: #1a2540; --line
 .dark .group:hover .group-hover\:text-white { color: #fff; }
 
 .dark .nav-item.active { background-color: #172a4d; color: #93c5fd; border-color: #60a5fa; }
+.theme-switch .theme-on { background-color: white; color: #1e293b; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15); }
+.theme-switch .theme-on .fa-sun { color: #f59e0b; }
+.dark .theme-switch .theme-on { background-color: #2a3a5c; color: #93c5fd; }
 .dark .pill-active { box-shadow: 0 4px 10px -2px rgba(237, 28, 36, 0.45); }
 
 @media (max-width: 767px) {

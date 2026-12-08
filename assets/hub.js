@@ -612,26 +612,43 @@ async function renderWhatsNewBanner() {
         </a>`;
 }
 
-// The <head> of each page applies the saved theme before paint; this adds the switch to the top bar.
+// The <head> of each page applies the saved theme before paint; this adds the Light/Dark switch to the
+// top bar and keeps every page on the chosen theme (including pages restored by Back and other tabs).
 function renderThemeToggle() {
     const nav = document.querySelector('body > nav');
     if (!nav) return;
     const root = document.documentElement;
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'theme-toggle h-10 w-10 rounded-full border border-slate-300 text-slate-600 hover:text-red-600 hover:border-red-300 transition-all';
+    const saved = () => { try { return localStorage.getItem('theme'); } catch { return null; } };
+    const group = document.createElement('div');
+    group.className = 'theme-switch flex items-center p-1 rounded-full border border-slate-300 bg-slate-100';
+    group.setAttribute('role', 'group');
+    group.ariaLabel = 'Theme';
+    group.innerHTML = [['light', 'fa-sun', 'Light'], ['dark', 'fa-moon', 'Dark']].map(([t, icon, label]) => `
+        <button type="button" data-theme="${t}" title="${label} theme" aria-label="${label} theme"
+                class="h-8 px-3 rounded-full flex items-center gap-1.5 text-[12px] font-bold text-slate-500 hover:text-red-600 transition-all">
+            <i class="fa-solid ${icon}"></i><span class="hidden sm:inline">${label}</span>
+        </button>`).join('');
     const sync = () => {
+        const s = saved();
+        if (s) root.classList.toggle('dark', s === 'dark');
         const dark = root.classList.contains('dark');
-        btn.innerHTML = `<i class="fa-solid ${dark ? 'fa-sun' : 'fa-moon'}"></i>`;
-        btn.title = btn.ariaLabel = dark ? 'Switch to light theme' : 'Switch to dark theme';
+        group.querySelectorAll('button').forEach(b => {
+            const on = (b.dataset.theme === 'dark') === dark;
+            b.classList.toggle('theme-on', on);
+            b.setAttribute('aria-pressed', on);
+        });
     };
-    btn.onclick = () => {
-        const dark = root.classList.toggle('dark');
-        try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch {}
+    group.onclick = e => {
+        const b = e.target.closest('button');
+        if (!b) return;
+        try { localStorage.setItem('theme', b.dataset.theme); } catch {}
+        root.classList.toggle('dark', b.dataset.theme === 'dark');
         sync();
     };
+    window.addEventListener('pageshow', sync);
+    window.addEventListener('storage', e => { if (e.key === 'theme') sync(); });
     sync();
-    nav.append(btn);
+    nav.append(group);
 }
 
 // ---------- boot ----------
