@@ -6,6 +6,8 @@ body { background-color: #e0f2fe; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
+.pill-scroll-btn:disabled { opacity: .35; cursor: default; pointer-events: none; }
+
 .pill-active {
     background-color: var(--qualys-red) !important;
     color: white !important;

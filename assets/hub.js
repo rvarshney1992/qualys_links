@@ -173,6 +173,41 @@ function applySearch(grid, term) {
     });
 }
 
+// Wraps a horizontally scrolling pill row with prev/next buttons, shown only when the row overflows.
+function addScrollButtons(row) {
+    if (!row) return;
+    const wrap = document.createElement('div');
+    wrap.className = 'pill-scroller flex items-center gap-2 ' + [...row.classList].filter(c => /^mb-/.test(c)).join(' ');
+    row.classList.remove(...[...row.classList].filter(c => /^mb-/.test(c)));
+    row.classList.add('flex-1', 'min-w-0', 'scroll-smooth');
+    const btn = (dir, icon, label) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'pill-scroll-btn shrink-0 h-9 w-9 mb-2 rounded-full bg-white border border-blue-200 text-slate-600 shadow-sm hover:text-red-600 hover:border-red-300 transition-all';
+        b.setAttribute('aria-label', label);
+        b.innerHTML = `<i class="fa-solid ${icon}"></i>`;
+        b.onclick = () => row.scrollBy({ left: dir * row.clientWidth * 0.8, behavior: 'smooth' });
+        return b;
+    };
+    const prev = btn(-1, 'fa-chevron-left', 'Scroll filters left');
+    const next = btn(1, 'fa-chevron-right', 'Scroll filters right');
+    row.replaceWith(wrap);
+    wrap.append(prev, row, next);
+
+    const update = () => {
+        const overflow = row.scrollWidth > row.clientWidth + 1;
+        prev.classList.toggle('hidden', !overflow);
+        next.classList.toggle('hidden', !overflow);
+        prev.disabled = row.scrollLeft <= 0;
+        next.disabled = row.scrollLeft + row.clientWidth >= row.scrollWidth - 1;
+    };
+    row.addEventListener('scroll', update, { passive: true });
+    new ResizeObserver(update).observe(row);
+    // Pills are rendered after the CSV/JSON loads and re-rendered on filter changes.
+    new MutationObserver(update).observe(row, { childList: true });
+    update();
+}
+
 // ---------- pages ----------
 
 async function initModulePage(modules, id) {
@@ -590,4 +625,5 @@ async function renderWhatsNewBanner() {
     else if (current === 'whats-new') initWhatsNew(modules);
     else if (current === 'news') initNews();
     else initModulePage(modules, current);
+    addScrollButtons(document.getElementById('category-pills'));
 })();
