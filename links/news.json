@@ -1,8 +1,58 @@
 {
- "updated": "2026-12-13T05:28+00:00",
- "edition": "2026-12-13",
+ "updated": "2026-12-14T04:47+00:00",
+ "edition": "2026-12-14",
  "errors": [],
  "news": [
+  {
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "source": "BleepingComputer",
+   "published": "2026-12-13T15:26+00:00",
+   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+   "categories": [
+    "General Security"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-12-14",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+   "link": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
+   "source": "Help Net Security",
+   "published": "2026-12-13T09:00+00:00",
+   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately…",
+   "categories": [
+    "Vulnerability Management",
+    "Data Breach",
+    "AI Security"
+   ],
+   "cves": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "edition": "2026-12-14",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "source": "The Hacker News",
+   "published": "2026-12-13T06:14+00:00",
+   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that…",
+   "categories": [
+    "Threat Intel & Actors",
+    "Identity & Access"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-12-14",
+   "advisories": [],
+   "kev": {}
+  },
   {
    "title": "EVE Online data breach exposes players' real-world identities",
    "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -247,7 +297,7 @@
    "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
    "source": "Dark Reading",
    "published": "2026-12-11T18:24+00:00",
-   "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "categories": [
     "General Security"
    ],
@@ -8485,57 +8535,6 @@
    "cves": [],
    "vendors": [],
    "edition": "2026-12-01",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-   "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-   "source": "BleepingComputer",
-   "published": "2026-11-29T15:16+00:00",
-   "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-   "categories": [
-    "Data Breach"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-11-29",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-   "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-   "source": "BleepingComputer",
-   "published": "2026-11-29T14:20+00:00",
-   "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
-   "categories": [
-    "Data Breach"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-11-29",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
-   "link": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
-   "source": "Help Net Security",
-   "published": "2026-11-29T09:00+00:00",
-   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug…",
-   "categories": [
-    "Vulnerability Management",
-    "Cloud & Container",
-    "Identity & Access",
-    "AI Security"
-   ],
-   "cves": [],
-   "vendors": [
-    "Entra",
-    "Microsoft"
-   ],
-   "edition": "2026-11-29",
    "advisories": [],
    "kev": {}
   }
