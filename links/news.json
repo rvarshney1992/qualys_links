@@ -1,8 +1,71 @@
 {
- "updated": "2026-12-19T18:01+00:00",
- "edition": "2026-12-19",
+ "updated": "2026-12-20T18:06+00:00",
+ "edition": "2026-12-20",
  "errors": [],
  "news": [
+  {
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+   "source": "The Record",
+   "published": "2026-12-20T16:43+00:00",
+   "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+   "categories": [
+    "Compliance & Policy"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-12-20",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+   "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+   "source": "The Record",
+   "published": "2026-12-20T16:22+00:00",
+   "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+   "categories": [
+    "General Security"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-12-20",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "source": "BleepingComputer",
+   "published": "2026-12-20T15:26+00:00",
+   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+   "categories": [
+    "Threat Intel & Actors",
+    "Data Breach"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-12-20",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+   "link": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
+   "source": "Help Net Security",
+   "published": "2026-12-20T09:00+00:00",
+   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned…",
+   "categories": [
+    "Ransomware & Malware",
+    "Data Breach",
+    "Identity & Access"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-12-20",
+   "advisories": [],
+   "kev": {}
+  },
   {
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -27,7 +90,7 @@
    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
    "source": "BleepingComputer",
    "published": "2026-12-19T15:17+00:00",
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
    "categories": [
     "Data Breach"
    ],
@@ -147,6 +210,21 @@
    "cves": [],
    "vendors": [],
    "edition": "2026-12-19",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+   "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+   "source": "Dark Reading",
+   "published": "2026-12-18T20:11+00:00",
+   "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+   "categories": [
+    "General Security"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-12-20",
    "advisories": [],
    "kev": {}
   },
@@ -10063,105 +10141,6 @@
    "cves": [],
    "vendors": [],
    "edition": "2026-12-06",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-06T17:23+00:00",
-   "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
-   "categories": [
-    "General Security"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-06",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Monash IVF data breach exposes fertility, patient data",
-   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-   "source": "BleepingComputer",
-   "published": "2026-12-06T15:13+00:00",
-   "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-   "categories": [
-    "Data Breach"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-06",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
-   "link": "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/",
-   "source": "Help Net Security",
-   "published": "2026-12-06T09:00+00:00",
-   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city…",
-   "categories": [
-    "Vulnerability Management",
-    "Data Breach",
-    "AI Security"
-   ],
-   "cves": [],
-   "vendors": [
-    "GitHub",
-    "Microsoft",
-    "SAP"
-   ],
-   "edition": "2026-12-06",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "source": "BleepingComputer",
-   "published": "2026-12-05T20:33+00:00",
-   "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-   "categories": [
-    "Vulnerability Management",
-    "Threat Intel & Actors",
-    "Data Breach"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-05",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "source": "BleepingComputer",
-   "published": "2026-12-05T19:29+00:00",
-   "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-   "categories": [
-    "Vulnerability Management"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-05",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-   "source": "The Hacker News",
-   "published": "2026-12-05T18:12+00:00",
-   "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet…",
-   "categories": [
-    "Vulnerability Management",
-    "AI Security"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-05",
    "advisories": [],
    "kev": {}
   }
