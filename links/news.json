@@ -1,8 +1,104 @@
 {
- "updated": "2026-12-25T19:32+00:00",
- "edition": "2026-12-25",
+ "updated": "2026-12-26T18:36+00:00",
+ "edition": "2026-12-26",
  "errors": [],
  "news": [
+  {
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "source": "BleepingComputer",
+   "published": "2026-12-26T16:49+00:00",
+   "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+   "categories": [
+    "General Security"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-12-26",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "source": "BleepingComputer",
+   "published": "2026-12-26T15:32+00:00",
+   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+   "categories": [
+    "Vulnerability Management",
+    "Threat Intel & Actors"
+   ],
+   "cves": [],
+   "vendors": [
+    "Exchange"
+   ],
+   "edition": "2026-12-26",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "source": "BleepingComputer",
+   "published": "2026-12-26T14:31+00:00",
+   "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+   "categories": [
+    "General Security"
+   ],
+   "cves": [],
+   "vendors": [
+    "Linux"
+   ],
+   "edition": "2026-12-26",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "source": "The Hacker News",
+   "published": "2026-12-26T08:47+00:00",
+   "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown…",
+   "categories": [
+    "Data Breach"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-12-26",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "source": "The Hacker News",
+   "published": "2026-12-26T06:46+00:00",
+   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout…",
+   "categories": [
+    "Threat Intel & Actors"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-12-26",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "source": "The Hacker News",
+   "published": "2026-12-25T22:10+00:00",
+   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July…",
+   "categories": [
+    "Identity & Access",
+    "Compliance & Policy"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-12-26",
+   "advisories": [],
+   "kev": {}
+  },
   {
    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
    "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
@@ -7863,198 +7959,6 @@
    "cves": [],
    "vendors": [],
    "edition": "2026-12-14",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "EVE Online data breach exposes players' real-world identities",
-   "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-   "source": "BleepingComputer",
-   "published": "2026-12-12T17:50+00:00",
-   "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-   "categories": [
-    "Threat Intel & Actors",
-    "Data Breach"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-13",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-   "source": "BleepingComputer",
-   "published": "2026-12-12T15:16+00:00",
-   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-   "categories": [
-    "Cloud & Container",
-    "AI Security"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-13",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-   "source": "BleepingComputer",
-   "published": "2026-12-12T14:10+00:00",
-   "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into…",
-   "categories": [
-    "Threat Intel & Actors",
-    "Identity & Access",
-    "AI Security"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-13",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-   "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-   "source": "The Hacker News",
-   "published": "2026-12-12T11:48+00:00",
-   "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other…",
-   "categories": [
-    "Vulnerability Management"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-13",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-   "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-   "source": "The Hacker News",
-   "published": "2026-12-12T10:53+00:00",
-   "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the…",
-   "categories": [
-    "Data Breach"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-13",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-   "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-   "source": "The Hacker News",
-   "published": "2026-12-12T10:10+00:00",
-   "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server…",
-   "categories": [
-    "Vulnerability Management",
-    "Identity & Access",
-    "AI Security"
-   ],
-   "cves": [],
-   "vendors": [
-    "Microsoft"
-   ],
-   "edition": "2026-12-13",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-   "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-   "source": "The Hacker News",
-   "published": "2026-12-12T09:44+00:00",
-   "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the…",
-   "categories": [
-    "Ransomware & Malware",
-    "Threat Intel & Actors"
-   ],
-   "cves": [],
-   "vendors": [
-    "Microsoft",
-    "Windows"
-   ],
-   "edition": "2026-12-13",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
-   "link": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
-   "source": "The Record",
-   "published": "2026-12-11T21:22+00:00",
-   "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.",
-   "categories": [
-    "General Security"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-12",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-   "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-   "source": "Dark Reading",
-   "published": "2026-12-11T21:13+00:00",
-   "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
-   "categories": [
-    "Ransomware & Malware"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-12",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
-   "link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-   "source": "The Record",
-   "published": "2026-12-11T21:02+00:00",
-   "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
-   "categories": [
-    "General Security"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-12",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "source": "BleepingComputer",
-   "published": "2026-12-11T20:16+00:00",
-   "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-   "categories": [
-    "Data Breach"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-12",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
-   "link": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
-   "source": "The Record",
-   "published": "2026-12-11T19:44+00:00",
-   "summary": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
-   "categories": [
-    "General Security"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-12",
    "advisories": [],
    "kev": {}
   }
