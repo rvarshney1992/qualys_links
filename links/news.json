@@ -1,8 +1,38 @@
 {
- "updated": "2026-12-26T18:36+00:00",
- "edition": "2026-12-26",
+ "updated": "2026-12-27T18:41+00:00",
+ "edition": "2026-12-27",
  "errors": [],
  "news": [
+  {
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "published": "2026-12-27T16:40+00:00",
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+   "categories": [
+    "Data Breach"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-12-27",
+   "advisories": [],
+   "kev": {}
+  },
+  {
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "source": "BleepingComputer",
+   "published": "2026-12-27T15:37+00:00",
+   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+   "categories": [
+    "Data Breach"
+   ],
+   "cves": [],
+   "vendors": [],
+   "edition": "2026-12-27",
+   "advisories": [],
+   "kev": {}
+  },
   {
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
    "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
@@ -7909,56 +7939,6 @@
    "cves": [],
    "vendors": [],
    "edition": "2026-12-15",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-   "source": "BleepingComputer",
-   "published": "2026-12-13T15:26+00:00",
-   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-   "categories": [
-    "General Security"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-14",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
-   "link": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
-   "source": "Help Net Security",
-   "published": "2026-12-13T09:00+00:00",
-   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately…",
-   "categories": [
-    "Vulnerability Management",
-    "Data Breach",
-    "AI Security"
-   ],
-   "cves": [],
-   "vendors": [
-    "Microsoft"
-   ],
-   "edition": "2026-12-14",
-   "advisories": [],
-   "kev": {}
-  },
-  {
-   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-   "source": "The Hacker News",
-   "published": "2026-12-13T06:14+00:00",
-   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that…",
-   "categories": [
-    "Threat Intel & Actors",
-    "Identity & Access"
-   ],
-   "cves": [],
-   "vendors": [],
-   "edition": "2026-12-14",
    "advisories": [],
    "kev": {}
   }
